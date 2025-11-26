@@ -4,11 +4,7 @@ An open-source hexapod robot for polyculture farming.
 
 ## The Problem
 
-Polyculture farming (combining multiple species of plants, trees, and animals) offers higher yields and environmental benefits, but lacks automation. Current agricultural robots:
-- Depend on cloud systems that harvest farmer data
-- Use wheels that crush diverse ground cover
-- Only work in uniform monoculture rows
-- Cost €50k–€200k
+Polyculture farming (combining multiple species of plants, trees, and animals) offers higher yields and environmental benefits, but lacks automation. Current agricultural robots are expensive, vendor-locked and focused on monoculture. 
 
 ## Our Approach
 
@@ -16,7 +12,9 @@ Mycelium is different:
 
 **Hexapod locomotion** — Six legs step over and through dense vegetation instead of crushing it. This makes polyculture automation physically possible.
 
-**Local-first AI** — All processing runs on-device (Jetson Orin Nano). No cloud required. Your farm data stays on your farm unless you choose to share it.
+**Local-first AI** — All processing runs on-device (Jetson Orin Nano). No cloud required. Your farm data stays on your farm unless you choose to share it with the community.
+
+**Modular tool use** — We envision a modular robot that can use different tools for seeding, weeding, fruit picking etc., likely varying per plant/tree species. 
 
 **Open source** — The agricultural transition requires a community effort. We build on [AntDroid](https://github.com/antdroid-hexapod/antdroid) and release everything openly.
 
