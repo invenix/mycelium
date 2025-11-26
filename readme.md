@@ -10,15 +10,15 @@ Polyculture farming (combining multiple species of plants, trees, and animals) o
 
 Mycelium is different:
 
-**Hexapod locomotion** — Six legs step over and through dense vegetation instead of crushing it. This makes polyculture automation physically possible.
+**Hexapod locomotion:** Six legs step over and through dense vegetation instead of crushing it. This makes polyculture automation physically possible.
 
-**Local-first AI** — All processing runs on-device (Jetson Orin Nano). No cloud required. Your farm data stays on your farm unless you choose to share it with the community.
+**Local-first AI:** All processing runs on-device (Jetson Orin Nano). No cloud required. Your farm data stays on your farm unless you choose to share it with the community.
 
-**Modular tool use** — We envision a modular robot that can use different tools for seeding, weeding, fruit picking etc., likely varying per plant/tree species. 
+**Modular tool use:** We envision a modular robot that can use different tools for seeding, weeding, fruit picking etc., likely varying per plant/tree species. 
 
-**Open source** — The agricultural transition requires a community effort. We build on [AntDroid](https://github.com/antdroid-hexapod/antdroid) and release everything openly.
+**Open source:** The agricultural transition requires a community effort. We build on [AntDroid](https://github.com/antdroid-hexapod/antdroid) and release everything openly.
 
-**Affordable** — Target BOM under €1,500.
+**Affordable:** Target BOM under €1,500.
 
 ## Architecture
 
